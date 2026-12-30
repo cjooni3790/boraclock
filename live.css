@@ -1,0 +1,49 @@
+.holder{min-width:0;min-height:310px}
+.live-view{position:relative;display:grid;align-items:center;width:100%;height:310px;container-type:inline-size}
+.live-expand{display:grid;place-items:center;width:100%;height:100%;padding:0 0 36px;cursor:zoom-in}
+.live-expand:focus-visible{outline-offset:-3px}
+.live-view .pause,.zoom-mark{display:grid;place-items:center;position:absolute;bottom:0;right:46px;width:38px;min-height:38px;height:38px;color:#574275;background:white;border-radius:50%;box-shadow:0 2px 10px #2621361c}
+.live-view .pause:disabled{visibility:hidden}
+.live-view .pause:hover,.zoom-mark:hover{color:var(--purple);background:#efe9ff}
+.zoom-mark{right:0}
+.zoom-mark .icon{width:18px}
+.screen{display:block;position:relative;width:96%;aspect-ratio:404/132}
+.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+[data-name=winter] .screen{aspect-ratio:352/136}
+[data-name=tank] .screen{aspect-ratio:288/116}
+[data-name=classic] .screen{aspect-ratio:288/108}
+[data-name=digital] .screen{aspect-ratio:288/92}
+:is([data-name=flip],[data-name=water]) .screen{aspect-ratio:352/94}
+:is([data-name=island],[data-name=analog]) .screen{width:min(76%,270px);aspect-ratio:1}
+.clock-art,.clock-art canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
+.clock-art{overflow:hidden;border-radius:5.2% / 15.9%;box-shadow:0 12px 20px -10px #1811374a}
+.clock-art:is(.winter,.tank,.rain,.beach):after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1.6px #ebfaff99}
+.clock-art.winter{border-radius:5.97% / 15.44%}
+.clock-art.tank{border-radius:7.3% / 18.1%}
+.clock-art.classic,.clock-art.digital{border-radius:7.3% / 20%;border:1px solid #748498}
+.clock-art.island,.clock-art.analog{border-radius:50%}
+.clock-art.flip,.clock-art.water{border-radius:4.26% / 15.96%}
+.clock-art .surf{top:auto;height:57.576%}
+dialog.expanded{width:min(96vw,1100px);padding:46px 12px 12px}
+dialog.expanded>img,dialog .zoom-mark{display:none}
+dialog .live-expand{cursor:zoom-out}
+dialog .live-view{height:auto}
+dialog .live-view .pause{right:0}
+dialog .screen{max-width:160dvh}
+dialog :is([data-name=island],[data-name=analog]) .screen{width:min(98%,68dvh,630px)}
+@media(max-width:1000px){
+  .holder{min-height:258px}
+  .live-view{height:258px}
+  :is([data-name=island],[data-name=analog]) .screen{max-width:218px}
+  dialog :is([data-name=island],[data-name=analog]) .screen{max-width:none}
+}
+@media(max-width:780px){
+  .holder{min-height:clamp(174px,51vw,275px)}
+  .live-view{height:clamp(174px,51vw,275px)}
+  :is([data-name=island],[data-name=analog]) .screen{width:min(42vw,232px);max-height:calc(100% - 2px)}
+  .live-expand{padding-bottom:40px}
+  .screen{max-width:570px}
+  dialog .screen{max-width:160dvh}
+  .live-view .pause{right:52px}.zoom-mark{right:6px}
+  .description{padding-top:6px}
+}
