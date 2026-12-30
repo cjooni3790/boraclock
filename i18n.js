@@ -14,7 +14,7 @@ const catalog = {
     ],
     "intro": "해변에 파도가 밀려오고, 창가에 눈이 쌓여요.\n열 가지 시계 중 하나를 골라 바탕화면에 띄우고\n알람과 타이머, 스톱워치를 무료로 쓰세요.",
     "download": "무료 다운로드",
-    "unpack": "압축을 모두 풀고 BoraClock.exe를 실행하세요.",
+    "unpack": "ZIP 파일의 압축을 모두 풀고 BoraClock.exe를 실행하세요. 별도의 설치는 필요하지 않습니다.",
     "cta": "시계 10종 둘러보기",
     "demo": "해변 시계 미리보기",
     "pause": "미리보기 일시 정지",
@@ -72,7 +72,7 @@ const catalog = {
     "steps": [
       [
         "시계 실행하기",
-        "받은 ZIP 파일을 문서 폴더처럼 쓰기 가능한 곳에 모두 풀고 BoraClock.exe를 실행하세요. 풍경을 사용하려면 Skins 폴더를 실행 파일 옆에 두세요."
+        "ZIP 파일의 압축을 모두 풀고 BoraClock.exe를 실행하세요. 별도의 설치는 필요하지 않습니다."
       ],
       [
         "위치와 크기 맞추기",
@@ -154,7 +154,7 @@ const catalog = {
     ],
     "intro": "Watch waves roll in or snow settle on a windowsill. Choose from ten free desktop clocks with alarms, a timer and a stopwatch.",
     "download": "Free download",
-    "unpack": "Extract the entire ZIP and run BoraClock.exe.",
+    "unpack": "Extract the entire ZIP file and run BoraClock.exe. No installation is required.",
     "cta": "Explore all 10 clocks",
     "demo": "Beach clock preview",
     "pause": "Pause preview",
@@ -212,7 +212,7 @@ const catalog = {
     "steps": [
       [
         "Open the clock",
-        "Extract the entire ZIP to a writable location such as Documents. Keep Skins next to BoraClock.exe and run the executable."
+        "Extract the entire ZIP file and run BoraClock.exe. No installation is required."
       ],
       [
         "Move and resize",
@@ -294,7 +294,7 @@ const catalog = {
     ],
     "intro": "波が寄せる砂浜から雪が積もる窓辺まで。10種類の時計からお気に入りを選んで、アラームやタイマー、ストップウォッチを無料で使えます。",
     "download": "無料ダウンロード",
-    "unpack": "ZIP をすべて展開して BoraClock.exe を実行します。",
+    "unpack": "ZIP ファイルをすべて展開して、BoraClock.exe を実行してください。インストールは不要です。",
     "cta": "10 種類の時計を見る",
     "demo": "ビーチの時計のプレビュー",
     "pause": "プレビューを一時停止",
@@ -352,7 +352,7 @@ const catalog = {
     "steps": [
       [
         "時計を起動する",
-        "ZIP をドキュメントなどの書き込み可能な場所にすべて展開します。Skins フォルダーを BoraClock.exe と同じ場所に置き、実行します。"
+        "ZIP ファイルをすべて展開して、BoraClock.exe を実行してください。インストールは不要です。"
       ],
       [
         "位置と大きさを調整する",
@@ -434,7 +434,7 @@ const catalog = {
     ],
     "intro": "从海浪轻拍的沙滩到落雪的窗边，任选十款桌面时钟之一，免费使用闹钟、计时器和秒表。",
     "download": "免费下载",
-    "unpack": "完整解压 ZIP 后，运行 BoraClock.exe。",
+    "unpack": "解压 ZIP 文件中的所有内容，然后运行 BoraClock.exe。无需安装。",
     "cta": "浏览 10 款时钟",
     "demo": "海滩时钟预览",
     "pause": "暂停预览",
@@ -492,7 +492,7 @@ const catalog = {
     "steps": [
       [
         "运行时钟",
-        "将 ZIP 完整解压到文档等可写文件夹。把 Skins 文件夹放在 BoraClock.exe 旁边，运行该程序。"
+        "解压 ZIP 文件中的所有内容，然后运行 BoraClock.exe。无需安装。"
       ],
       [
         "调整位置和大小",
@@ -574,7 +574,7 @@ const catalog = {
     ],
     "intro": "從海浪輕拍的沙灘到飄雪的窗邊，任選十款桌面時鐘之一，免費使用鬧鐘、計時器和碼錶。",
     "download": "免費下載",
-    "unpack": "完整解壓縮 ZIP 後，執行 BoraClock.exe。",
+    "unpack": "將 ZIP 檔案完整解壓縮後，執行 BoraClock.exe。無須安裝。",
     "cta": "瀏覽 10 款時鐘",
     "demo": "海灘時鐘預覽",
     "pause": "暫停預覽",
@@ -632,7 +632,7 @@ const catalog = {
     "steps": [
       [
         "執行時鐘",
-        "將 ZIP 完整解壓縮到文件等可寫入的資料夾。把 Skins 資料夾放在 BoraClock.exe 旁邊，再執行程式。"
+        "將 ZIP 檔案完整解壓縮後，執行 BoraClock.exe。無須安裝。"
       ],
       [
         "調整位置與大小",
